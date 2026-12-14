@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unslop Visual Audit (Before/After)"
+  short_description: "Audita las señales de slop con unslop, define la dirección y genera una lámina comparativa Antes/Después antes de tocar código"
+  default_prompt: "Usa $unslop-visual-audit para auditar esta pantalla con unslop, proponer la dirección y entregarme la comparativa Antes/Después antes de aplicar ningún cambio."
